@@ -1,4 +1,5 @@
 {
+ "hint.turn": "Drag to turn",
  "app.name": "Animal Sanctuary",
  "app.tagline": "Rescue wild animals and set them free.",
  "ui.ok": "Continue",

@@ -50,8 +50,8 @@ func _animal_name(who: String) -> String:
 func _on_freed(a: Dictionary, coins: float, first: bool) -> void:
 	var p := view.place_of(a)
 	view.leave(a, p)
-	view.say(p - Vector2(0, view.animal_size()), "+" + BTNumber.short(coins), Color("ffe08a"))
-	fly_coins(p - Vector2(0, 60), 8)
+	view.say(p + Vector3(0, 1.6, 0), "+" + BTNumber.short(coins), Color("ffe08a"))
+	fly_coins(view.spot(p + Vector3(0, 0.8, 0)), 8)
 	BT.audio.play("gate", 1.0, 0.7)
 	BT.haptics.pulse(25)
 	if first:
@@ -63,14 +63,14 @@ func _make_stage() -> Control:
 	view = SanctuaryStage.new()
 	view.game = game
 	view.font = heading
-	view.given.connect(func(a: Dictionary, thing: String, p: Vector2) -> void: _give(a, thing, p))
-	view.opened.connect(func(a: Dictionary, _p: Vector2) -> void: game.let_go(a))
+	view.given.connect(func(a: Dictionary, thing: String, p: Vector3) -> void: _give(a, thing, p))
+	view.opened.connect(func(a: Dictionary, _p: Vector3) -> void: game.let_go(a))
 	view.chosen.connect(func(_a: Dictionary) -> void:
 		if tab == "pens" and not is_busy():
 			open_tab(tab))
 	return view
 
-func _give(a: Dictionary, thing: String, p: Vector2) -> void:
+func _give(a: Dictionary, thing: String, p: Vector3) -> void:
 	if game.care(a, thing):
 		view.give(a, thing)
 		view.say(p, BT.t("care.good"), Color("c6ff9e"))
@@ -88,10 +88,16 @@ func _auto() -> void:
 	var did := game.help(0.35)
 	if did.get("did", "") == "care":
 		view.give(did.a, did.thing)
-		view.love(view.place_of(did.a) - Vector2(0, view.animal_size() * 0.9), 2)
+		view.love(view.head_of(did.a), 2)
 		BT.audio.play("care", randf_range(0.95, 1.1), 0.25)
 	if auto_buy(game.upgrades, 0.4):
 		game.stats.add("buys")
+
+func _big() -> Callable:
+	var coins := game.wallet.get_amount("coins")
+	if game.can_move():
+		return _move if coins >= float(game.cfg.places[game.place + 1].cost) else Callable()
+	return _protect if game.can_protect() and coins >= float(game.cfg.wild[game.wild].cost) else Callable()
 
 func _make_hud() -> void:
 	_money = dark_panel()
@@ -147,7 +153,7 @@ func _update() -> void:
 	if _coin_wait <= 0.0 and game.rate() > 0.0:
 		# Visitors at the gate give something.
 		_coin_wait = 2.4
-		fly_coins(view.gate_at() - Vector2(0, 40), 2)
+		fly_coins(view.spot(view.gate_at() + Vector3(0, 1.5, 0)), 2)
 	var seen := ""
 	for a in game.pens:
 		seen += "%d:%d:%d:%s," % [a.id, a.at, int(a.rest > 0.0), a.id == view.pick]
@@ -183,7 +189,7 @@ func _tab_pens() -> void:
 		elif n != "" and a.id != view.pick:
 			side_button(h, BT.t("need." + n) if game.is_marked(a) else "?", col("accent"), func() -> void:
 				if game.is_marked(a):
-					_give(a, n, view.place_of(a) - Vector2(0, view.animal_size()))
+					_give(a, n, view.head_of(a))
 				else:
 					view.pick = a.id
 					open_tab("pens"))

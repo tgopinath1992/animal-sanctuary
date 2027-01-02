@@ -17,6 +17,13 @@ func _ready() -> void:
 	main.close_popup()
 	var ok: bool = main.game.stats.value("freed") > 3 and main.game.stats.value("buys") > 0 and main.game.wild == 4 and main.goals.number > 0
 	main.air._gift = {}
+	# The view turns when it is dragged.
+	var yaw: float = main.view.yaw
+	main.view.press(Vector2(20, 300))
+	main.view.move(Vector2(60, 300))
+	main.view.move(Vector2(150, 305))
+	main.view.release(Vector2(150, 305))
+	ok = ok and absf(main.view.yaw - yaw) > 0.1 and main.view.has_turned
 	main.air.bring_gift()
 	ok = ok and main.air.touch(main.air.gift_place())
 	main.set_speed(4)
@@ -32,7 +39,7 @@ func _ready() -> void:
 	a.at = a.needs.size()
 	a.rest = 0.0
 	var n: int = main.game.pens.size()
-	main.view.touch(main.view.place_of(a) - Vector2(0, 30))
+	main.view.touch(main.view.spot(main.view.place_of(a) + Vector3(0, 0.6, 0)))
 	ok = ok and main.game.pens.size() == n - 1
 	main._key(KEY_SPACE)
 	main._key(KEY_Q)

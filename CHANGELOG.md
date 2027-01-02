@@ -1,4 +1,7 @@
 # Changelog
 
+## 0.2.0 - 2027-01-02
+The sanctuary is now real 3D. Turn it with your finger and watch the animals from all sides. The autopilot now also moves on and protects wild places by itself.
+
 ## 0.1.0 - 2027-01-02
 First playable version, small on purpose. Hurt and lost wild animals arrive at your gate. Watch how each one behaves, work out what it needs, and care for it until it is strong. Then open the gate: an empty pen is a success, and every animal you free makes the sanctuary grow. Grow from a backyard to a wild reserve, and protect four wild places for good. English only.

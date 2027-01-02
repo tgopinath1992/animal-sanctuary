@@ -20,22 +20,22 @@
   "screenshots": [
     {
       "src": "/games/animal-sanctuary/screen-desktop.jpg",
-      "alt": "A fox, a red panda, a squirrel and a pangolin in a forest home",
+      "alt": "A squirrel, a red panda, a fox and a pangolin in the forest home",
       "kind": "desktop"
     },
     {
       "src": "/games/animal-sanctuary/screen-desktop-2.jpg",
-      "alt": "Otters, a flamingo, an owl and a fox by a river bend, with the care list",
+      "alt": "Otters, a flamingo, an owl and a red panda by the river",
       "kind": "desktop"
     },
     {
       "src": "/games/animal-sanctuary/screen-phone.jpg",
-      "alt": "A fox, a red panda, a squirrel and a pangolin in a forest home, on a phone",
+      "alt": "A squirrel, a red panda, a fox and a pangolin in the forest home, on a phone",
       "kind": "phone"
     },
     {
       "src": "/games/animal-sanctuary/screen-phone-2.jpg",
-      "alt": "Otters, a flamingo, an owl and a fox by a river bend, with the care list, on a phone",
+      "alt": "Otters, a flamingo, an owl and a red panda by the river, on a phone",
       "kind": "phone"
     }
   ],
@@ -44,7 +44,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/animal-sanctuary",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -64,6 +64,7 @@
     "Desktop"
   ],
   "features": [
+    "Real 3D: drag to turn the view, pinch or scroll to come closer",
     "Read each animal by what it does",
     "Twelve kinds of animals, each with a short fact",
     "Freeing animals is how you grow",
@@ -84,6 +85,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "The sanctuary is now real 3D. Turn it with your finger and watch the animals from all sides. The autopilot now also moves on and protects wild places by itself.",
     "First playable version, small on purpose."
   ],
   "accessibility": [
