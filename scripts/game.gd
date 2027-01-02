@@ -67,7 +67,7 @@ func arrive_time() -> float:
 	return float(cfg.arrive) * pow(0.84, upgrades.level("van"))
 
 func hand_time() -> float:
-	return 2.2 * pow(0.82, upgrades.level("keepers"))
+	return 2.2 * pow(0.82, maxi(upgrades.level("keepers"), 1))
 
 ## The vet knows what these animals need.
 func is_marked(a: Dictionary) -> bool:
@@ -164,20 +164,27 @@ func tick(delta: float) -> void:
 		add(_who_comes())
 	achievements.check(stats)
 
-## One piece of work for the team, when its hands are free. Returns what it did.
+## The keepers help on their own, once you have hired some. Returns what they did.
 func help(seconds: float) -> Dictionary:
+	if upgrades.level("keepers") == 0:
+		return {}
 	_hand -= seconds
 	if _hand > 0.0:
 		return {}
+	var did := work()
+	if not did.is_empty():
+		_hand = hand_time()
+	return did
+
+## The next useful piece of work: let a strong animal go, or give one what it needs.
+func work() -> Dictionary:
 	for a in pens:
 		if is_strong(a):
-			_hand = hand_time()
 			let_go(a)
 			return {"did": "free", "a": a}
 	for a in pens:
 		var n := need(a)
 		if n != "":
-			_hand = hand_time()
 			care(a, n)
 			return {"did": "care", "a": a, "thing": n}
 	return {}

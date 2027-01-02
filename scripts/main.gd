@@ -84,21 +84,6 @@ func _give(a: Dictionary, thing: String, p: Vector3) -> void:
 func _worth() -> float:
 	return maxf(game.rate(), float(game.cfg.places[game.place].worth) * 1.2 * game.bonus())
 
-func _auto() -> void:
-	var did := game.help(0.35)
-	if did.get("did", "") == "care":
-		view.give(did.a, did.thing)
-		view.love(view.head_of(did.a), 2)
-		BT.audio.play("care", randf_range(0.95, 1.1), 0.25)
-	if auto_buy(game.upgrades, 0.4):
-		game.stats.add("buys")
-
-func _big() -> Callable:
-	var coins := game.wallet.get_amount("coins")
-	if game.can_move():
-		return _move if coins >= float(game.cfg.places[game.place + 1].cost) else Callable()
-	return _protect if game.can_protect() and coins >= float(game.cfg.wild[game.wild].cost) else Callable()
-
 func _make_hud() -> void:
 	_money = dark_panel()
 	hud.add_child(_money)
@@ -135,6 +120,12 @@ func _layout_hud(inset: float) -> void:
 
 func _tick(delta: float) -> void:
 	game.tick(delta)
+	# The keepers you hired help an animal now and then. Everything else is up to you.
+	var did := game.help(delta)
+	if did.get("did", "") == "care":
+		view.give(did.a, did.thing)
+		view.love(view.head_of(did.a), 2)
+		BT.audio.play("care", randf_range(0.95, 1.1), 0.25)
 
 func _update() -> void:
 	var own := game.wallet.get_amount("coins")
@@ -210,7 +201,7 @@ func _tab_team() -> void:
 			var n := game.upgrades.level(id)
 			var full := game.upgrades.is_maxed(id)
 			w[0].text = "%s · %s" % [BT.t("up." + id), BT.t("ui.level", {"n": n})]
-			w[1].text = BT.t("up.nurse.%d" % n) if id == "nurse" else BT.t("up.%s.info" % id, {"n": {"keepers": snappedf(game.hand_time(), 0.1), "comfort": snappedf(game.rest_time(), 0.1), "van": snappedf(game.arrive_time(), 0.1), "fame": n * 25}[id]})
+			w[1].text = BT.t("up.nurse.%d" % n) if id == "nurse" else BT.t("up.keepers.none" if id == "keepers" and n == 0 else "up.%s.info" % id, {"n": {"keepers": snappedf(game.hand_time(), 0.1), "comfort": snappedf(game.rest_time(), 0.1), "van": snappedf(game.arrive_time(), 0.1), "fame": n * 25}[id]})
 			b.text = BT.t("ui.max") if full else BTNumber.short(game.upgrades.next_cost(id))
 			b.disabled = full or game.wallet.get_amount("coins") < game.upgrades.next_cost(id))
 

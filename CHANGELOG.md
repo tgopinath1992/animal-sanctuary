@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.2 - 2027-01-02
+You play by hand now: the Auto button is gone. Keepers you hire still help the animals. The speed button stays.
+
 ## 0.2.1 - 2027-01-02
 The vet and the keepers are now people. The forest around is calmer, so the animals stand out.
 

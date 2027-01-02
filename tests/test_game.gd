@@ -53,9 +53,14 @@ func test_arrivals_fill_the_pens_only() -> void:
 		g.tick(0.1)
 	eq(g.pens.size(), g.space())
 
-func test_the_team_works_alone() -> void:
+func test_keepers_work_once_hired() -> void:
 	seed(2)
 	var g := SanctuaryGame.new()
+	for i in 900:
+		g.tick(0.1)
+		g.help(0.1)
+	eq(g.stats.value("freed"), 0, "without keepers nobody helps")
+	g.upgrades.levels["keepers"] = 1
 	for i in 900:
 		g.tick(0.1)
 		g.help(0.1)
@@ -87,7 +92,7 @@ func test_save() -> void:
 	eq(odd.wild, 0)
 	eq(odd.free.size() + odd.pens.size(), 0)
 
-## The autopilot with the big decisions, at normal speed.
+## A steady player who helps every two seconds and takes the big steps, at normal speed.
 func test_pacing() -> void:
 	seed(5)
 	var g := SanctuaryGame.new()
@@ -97,6 +102,8 @@ func test_pacing() -> void:
 		t += 0.25
 		g.tick(0.25)
 		g.help(0.25)
+		if fmod(t, 2.0) == 0.0:
+			g.work()
 		var own := g.wallet.get_amount("coins")
 		for u in g.cfg.upgrades:
 			if not g.upgrades.is_maxed(u.id) and g.upgrades.next_cost(u.id) <= own * 0.4:
