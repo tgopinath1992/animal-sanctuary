@@ -1,10 +1,21 @@
 # Animal Sanctuary
 
-Rescue wild animals and set them free.
+Hurt and lost wild animals arrive at your gate. Watch how each one behaves, work out what it needs, and care for it until it is strong. Then open the gate: an empty pen is a success, and every animal you free makes the sanctuary grow. Grow from a backyard to a wild reserve, and protect four wild places for good.
 
-Status: **planned**, number 9 of 15. There is nothing to play yet. See [IMPLEMENTATION_STATUS.md](IMPLEMENTATION_STATUS.md) and the [first outline](documentation/design.md).
+A BanianTree Games project, made with Godot 4.7.2. See [IMPLEMENTATION_STATUS.md](IMPLEMENTATION_STATUS.md) for what is done and what is not.
 
-Part of [BanianTree Games](https://github.com/tgopinath1992/baniantree-game-management). Built with Godot 4.7.2 and the shared [engine](https://github.com/tgopinath1992/baniantree-game-engine), pinned by `engine.lock`.
+## Play and change it
+Open the folder in Godot 4.7.2 and press Play, or use a Codespace. Space looks at the next animal, 1 to 5 switch tabs. A switches the autopilot, S changes the speed.
 
-    godot --headless --path . --import
-    godot --headless --path . -s tests/run_tests.gd
+```bash
+godot --headless --path . --import
+godot --headless --path . -s tests/run_tests.gd
+godot --headless --path . res://tests/smoke.tscn
+```
+
+- Rules: `scripts/game.gd`. Picture area: `scripts/stage.gd`. Screen: `scripts/main.gd`.
+- Numbers: `configurations/game.json`. Texts: `localization/en.json`.
+- Pictures are cut by `tools/build_art.py`, sounds are made by `tools/build_audio.py`.
+- The shared code in `addons/bt_engine` is copied from [baniantree-game-engine](https://github.com/tgopinath1992/baniantree-game-engine) by `tools/sync_engine.sh`. Do not edit it here.
+
+Every push is tested and built in the cloud. Code and art are all rights reserved, see [LICENSE](LICENSE) and [ASSET_LICENSES.md](ASSET_LICENSES.md).

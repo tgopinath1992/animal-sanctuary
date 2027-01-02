@@ -4,6 +4,31 @@
    "size": "1536x1024",
    "transparent": false,
    "prompt": "Create an image, landscape 3:2 (1536x1024). Key art for a game called Animal Sanctuary: an open wooden gate in the centre with a healthy young spotted deer stepping through it into a wide green wild valley, a red panda on the fence, an elephant calf and a small owl watching nearby, a cosy rescue shelter with feeding bowls to one side, morning light. Main subject centred, with spare room at left and right. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, warm key light from upper left, cool rim light, crisp silhouettes, saturated but natural colours. No people, no hands, no text, no letters, no logos, no watermark."
+  },
+  "wild-animals": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate friendly wild animals in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, full body, all facing LEFT in three-quarter view, clear empty space between them, nothing touching. Row 1: a hedgehog; a small owl standing on the ground; a red squirrel; a spotted deer fawn. Row 2: a red fox; a red panda; an otter; a pink flamingo. Row 3: a pangolin; a baby elephant; a snow leopard; a tiger cub. Premium stylised 3D mobile game art, chunky rounded shapes, big kind eyes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No people, no text, no letters, no grid lines, no watermark."
+  },
+  "wild-things": {
+   "size": "1536x1024",
+   "transparent": true,
+   "prompt": "Create an image, landscape 1536x1024, fully transparent background. A game sprite sheet: exactly 12 separate objects in a strict grid of 4 columns and 3 rows, each centred in its cell, same visual size, clear empty space between them, nothing touching. Row 1: a wooden bowl of fresh fruit and leaves; a round steel bowl of clean water; a folded warm red blanket; a roll of white bandage. Row 2: a cosy straw bed; a colourful play ball; a magnifying glass; a green ear trumpet stethoscope. Row 3: a shiny red heart; an open wooden gate; a wooden rescue crate with air holes; a small round leafy tree. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, light from above, crisp silhouettes, saturated but natural colours. No animals, no people, no text, no letters, no crosses, no grid lines, no watermark."
+  },
+  "wild-yard": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: the friendly backyard of a small animal rescue shelter seen straight on; the lower two thirds are a broad, flat, empty lawn of short soft grass; behind it a low wooden fence, a cosy wooden barn with a tiled roof at the left, a banyan tree at the right and gentle hills in morning sun. Calm, empty, uncluttered middle and foreground. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, saturated but natural colours. No animals, no people, no text, no letters, no signs, no watermark."
+  },
+  "wild-river": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a forest river sanctuary seen straight on; the lower two thirds are a broad, flat, empty clearing of short grass and sand beside a calm clear river at the back; tall leafy trees, a small wooden footbridge and a waterfall far behind, sunbeams through the leaves. Calm, empty, uncluttered middle and foreground. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, saturated but natural colours. No animals, no people, no text, no letters, no watermark."
+  },
+  "wild-reserve": {
+   "size": "1536x1024",
+   "transparent": false,
+   "prompt": "Create an image, landscape 1536x1024. A game background: a vast protected wild reserve seen straight on; the lower two thirds are a broad, flat, empty golden and green grassland; far behind it scattered flat-topped trees, a shining lake and snowy mountains under a wide sky at golden hour. Calm, empty, uncluttered middle and foreground. Premium stylised 3D mobile game art, chunky rounded shapes, rich painterly materials, saturated but natural colours. No animals, no people, no fences, no text, no letters, no watermark."
   }
  }
 }

@@ -1,0 +1,201 @@
+{
+ "offline_cap_hours": 8,
+ "rest": 5.0,
+ "arrive": 7.0,
+ "gift": 26,
+ "donate": 0.22,
+ "needs": [
+  "food",
+  "water",
+  "blanket",
+  "bandage",
+  "bed",
+  "ball"
+ ],
+ "places": [
+  {
+   "id": "yard",
+   "cost": 0,
+   "space": 3,
+   "scene": "yard",
+   "worth": 1,
+   "steps": 2
+  },
+  {
+   "id": "forest",
+   "cost": 300,
+   "space": 4,
+   "scene": "yard",
+   "worth": 5,
+   "steps": 3
+  },
+  {
+   "id": "river",
+   "cost": 5200,
+   "space": 6,
+   "scene": "river",
+   "worth": 26,
+   "steps": 4
+  },
+  {
+   "id": "reserve",
+   "cost": 75000,
+   "space": 8,
+   "scene": "reserve",
+   "worth": 150,
+   "steps": 5
+  }
+ ],
+ "animals": [
+  {
+   "id": "hedgehog",
+   "place": 0
+  },
+  {
+   "id": "owl",
+   "place": 0
+  },
+  {
+   "id": "squirrel",
+   "place": 0
+  },
+  {
+   "id": "fawn",
+   "place": 0
+  },
+  {
+   "id": "fox",
+   "place": 1
+  },
+  {
+   "id": "redpanda",
+   "place": 1
+  },
+  {
+   "id": "pangolin",
+   "place": 1
+  },
+  {
+   "id": "otter",
+   "place": 2
+  },
+  {
+   "id": "flamingo",
+   "place": 2
+  },
+  {
+   "id": "elephant",
+   "place": 3
+  },
+  {
+   "id": "snowleopard",
+   "place": 3
+  },
+  {
+   "id": "tiger",
+   "place": 3
+  }
+ ],
+ "upgrades": [
+  {
+   "id": "keepers",
+   "base_cost": 30,
+   "growth": 2.9,
+   "max_level": 10,
+   "currency": "coins"
+  },
+  {
+   "id": "comfort",
+   "base_cost": 45,
+   "growth": 3.1,
+   "max_level": 8,
+   "currency": "coins"
+  },
+  {
+   "id": "van",
+   "base_cost": 60,
+   "growth": 3.1,
+   "max_level": 8,
+   "currency": "coins"
+  },
+  {
+   "id": "nurse",
+   "base_cost": 80,
+   "growth": 6.0,
+   "max_level": 3,
+   "currency": "coins"
+  },
+  {
+   "id": "fame",
+   "base_cost": 70,
+   "growth": 2.5,
+   "max_level": 16,
+   "currency": "coins"
+  }
+ ],
+ "wild": [
+  {
+   "id": "meadow",
+   "cost": 420000
+  },
+  {
+   "id": "wetland",
+   "cost": 1400000
+  },
+  {
+   "id": "mountain",
+   "cost": 4200000
+  },
+  {
+   "id": "rainforest",
+   "cost": 12000000
+  }
+ ],
+ "achievements": [
+  {
+   "id": "free1",
+   "stat": "freed",
+   "goal": 1
+  },
+  {
+   "id": "free25",
+   "stat": "freed",
+   "goal": 25
+  },
+  {
+   "id": "free100",
+   "stat": "freed",
+   "goal": 100
+  },
+  {
+   "id": "kinds6",
+   "stat": "kinds",
+   "goal": 6
+  },
+  {
+   "id": "kinds12",
+   "stat": "kinds",
+   "goal": 12
+  },
+  {
+   "id": "trust",
+   "stat": "trusted",
+   "goal": 10
+  },
+  {
+   "id": "reserve",
+   "stat": "place",
+   "goal": 3
+  },
+  {
+   "id": "wild1",
+   "stat": "wild",
+   "goal": 1
+  },
+  {
+   "id": "wild4",
+   "stat": "wild",
+   "goal": 4
+  }
+ ]
+}
