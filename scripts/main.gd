@@ -221,7 +221,8 @@ func _tab_book() -> void:
 		if n == 0:
 			words(h, "?", BT.t("book.unknown"))
 		else:
-			words(h, "%s  %s" % [_animal_name(x.id), "★".repeat(game.stars(x.id))], BT.t("animal.%s.fact" % x.id) + "\n" + BT.t("book.count", {"n": n}))
+			words(h, _animal_name(x.id), BT.t("animal.%s.fact" % x.id) + "\n" + BT.t("book.count", {"n": n}))
+			h.add_child(_stars(game.stars(x.id)))
 
 func _tab_home() -> void:
 	if game.can_move():
@@ -238,7 +239,7 @@ func _tab_home() -> void:
 		h.add_child(BTUI.icon(load("res://assets/things/tree.webp"), 80))
 		words(h, BT.t("wild." + game.cfg.wild[i].id), BT.t("wild.done") if i < game.wild else "")
 		if i < game.wild:
-			h.add_child(title("✓", 36, col("good")))
+			h.add_child(title(BT.t("ui.done"), 24, col("good")))
 		elif i == game.wild and not game.can_move():
 			var b := side_button(h, BTNumber.short(game.cfg.wild[i].cost), col("good"), _protect)
 			live.append(func() -> void: b.disabled = game.wallet.get_amount("coins") < float(game.cfg.wild[i].cost))
@@ -298,3 +299,16 @@ func _key(code: Key) -> void:
 	var i := [KEY_Q, KEY_W, KEY_E, KEY_R, KEY_T, KEY_Y].find(code)
 	if i >= 0 and not view.chosen_animal().is_empty():
 		view.touch(view.tray_at(i))
+
+## The font has no star, so the three stars of an animal are drawn.
+func _stars(n: int) -> Control:
+	var c := Control.new()
+	c.custom_minimum_size = Vector2(96, 40)
+	c.mouse_filter = MOUSE_FILTER_IGNORE
+	c.draw.connect(func() -> void:
+		for i in 3:
+			var star := PackedVector2Array()
+			for k in 10:
+				star.append(Vector2(16 + i * 32, c.size.y * 0.5) + Vector2.from_angle(k * PI / 5.0 - PI * 0.5) * (14.0 if k % 2 == 0 else 6.0))
+			c.draw_colored_polygon(star, Color("e9a21b") if i < n else col("line")))
+	return c

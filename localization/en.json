@@ -137,5 +137,6 @@
  "animal.snowleopard": "Snow leopard",
  "animal.snowleopard.fact": "A long, thick tail helps it balance on cliffs.",
  "animal.tiger": "Tiger",
- "animal.tiger.fact": "No two tigers have the same stripes."
+ "animal.tiger.fact": "No two tigers have the same stripes.",
+ "ui.done": "Done"
 }
