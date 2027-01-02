@@ -1,4 +1,4 @@
-# Status: 0.2.0, small playable version
+# Status: 0.2.1, small playable version
 
 ## In the game
 Hurt and lost wild animals arrive at your gate. Watch how each one behaves, work out what it needs, and care for it until it is strong. Then open the gate: an empty pen is a success, and every animal you free makes the sanctuary grow. Grow from a backyard to a wild reserve, and protect four wild places for good.

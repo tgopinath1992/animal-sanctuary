@@ -44,7 +44,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/animal-sanctuary",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -85,6 +85,7 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "The vet and the keepers are now people. The forest around is calmer, so the animals stand out.",
     "The sanctuary is now real 3D. Turn it with your finger and watch the animals from all sides. The autopilot now also moves on and protects wild places by itself.",
     "First playable version, small on purpose."
   ],

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.1 - 2027-01-02
+The vet and the keepers are now people. The forest around is calmer, so the animals stand out.
+
 ## 0.2.0 - 2027-01-02
 The sanctuary is now real 3D. Turn it with your finger and watch the animals from all sides. The autopilot now also moves on and protects wild places by itself.
 

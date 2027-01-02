@@ -53,8 +53,9 @@ cat('snowleopard', '#dfe4ec', '#ffffff', '#5a6070', True); cat('tiger', '#f08a28
 def board(m): m.box((.3, .4, .04), (.34, .46, .3), WOOD, bevel=.02, joint=HAND); m.box((.24, .32, .05), (.34, .48, .31), '#ffffff', bevel=.01, joint=HAND)
 def bucket(m): m.cyl(.13, .24, (.42, .2, .18), '#4a9ad8', top=.17, n=14, joint=HAND, mat=SHINY); m.ring(.15, .014, (.42, .42, .18), STEEL, n=14, m=5, joint=HAND); m.ball((.14, .07, .14), (.42, .44, .18), '#e8783a', joint=HAND)
 def bag(m): m.box((.34, .26, .16), (.42, .2, .18), '#ffffff', bevel=.05, joint=HAND); m.box((.16, .05, .18), (.42, .3, .18), '#e8443a', bevel=.01, joint=HAND); m.box((.05, .16, .18), (.42, .25, .18), '#e8443a', bevel=.01, joint=HAND)
-def nurse(m, h): m.ball((.32, .2, .3), (0, h + .16, -.02), '#ffffff', cut=0.0); m.box((.16, .05, .05), (0, h + .24, .27), '#e8443a', bevel=.01); m.box((.05, .16, .05), (0, h + .185, .27), '#e8443a', bevel=.01)
-biped('vet', 'bear', '#7ad0c0', '#4a9a90', hat=nurse, hold=bag); biped('keeper', 'rabbit', '#6aa84a', '#5a6a4a', hat=straw, hold=bucket); biped('helper', 'panda', '#e8a62c', '#4a5a70', hat=cap('#3f8a5a'), hold=board); biped('helper2', 'dog', '#5a8ad8', '#3f4560', hat=cap('#e8584a'), hold=bucket)
+def cross(m): m.box((.14, .045, .03), (0, .85, .18), '#e8443a', bevel=.01); m.box((.045, .14, .03), (0, .8, .18), '#e8443a', bevel=.01)
+cross(human('vet', '#a8683e', '#1c1210', '#ffffff', '#4a9a90', 'bun', hold=bag)); human('keeper', '#e8b48a', '#a84a20', '#6aa84a', '#5a6a4a', hat='straw', hold=bucket, beard='#a84a20')
+human('helper', '#f0c8a4', '#5a3018', '#e8a62c', '#4a5a70', 'tail', hat='cap', hatc='#3f8a5a', hold=board); human('helper2', '#8a5432', '#1c1210', '#5a8ad8', '#3f4560', hat='cap', hatc='#e8584a', hold=bucket, tall=.88)
 # ---- what they give, each about half a unit ----
 m = Model('food'); m.lathe([(0, 0), (.22, 0), (.3, .18), (.26, .18), (.18, .06), (0, .06)], (0, 0, 0), '#e8683a', n=20, mat=SHINY); [m.ball(.09, (.12 * math.cos(i * 1.6), .18, .12 * math.sin(i * 1.6)), ('#8fce5c', '#ff9a3a', '#e8443a', '#ffd24a')[i]) for i in range(4)]
 m = Model('water'); m.lathe([(0, 0), (.22, 0), (.3, .18), (.26, .18), (.18, .06), (0, .06)], (0, 0, 0), '#3f8fe0', n=20, mat=SHINY); m.cyl(.25, .03, (0, .13, 0), '#9fe4ff', n=20, mat=SHINY, bevel=0)

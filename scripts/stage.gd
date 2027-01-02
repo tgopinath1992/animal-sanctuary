@@ -154,16 +154,16 @@ func _build() -> void:
 		for i in 12:
 			still_t("disc", Transform3D(Basis.from_scale(Vector3(3.0, 0.3, 1.5)), Vector3(-22 + i * 4.0, -0.09, -6.4 + sin(i * 0.8) * 1.0)), Color("5cc4ec"))
 			still(["lily", "reed"][i % 2], Vector3(-16 + i * 2.7, -0.08, -5.6 + sin(i * 2.0) * 0.8), i, 1.4)
-	for i in 70:
+	for i in 22:
 		var a := i * 2.4
-		var r := 7.8 + sqrt(i) * 1.9
+		var r := 8.6 + sqrt(i) * 3.0
 		var p := Vector3(sin(a) * r, -0.12, cos(a) * r)
 		if s == "river" and absf(p.z + 6.4) < 2.6:
 			continue
-		var what: String = {"yard": ["tree", "flower", "pine", "bush", "appletree", "grass", "flower2"], "river": ["tree", "reed", "bush", "flower", "pine", "grass", "berries"], "reserve": ["acacia", "grass", "rock", "acacia", "bush", "flower2", "grass"]}[s][i % 7]
+		var what: String = {"yard": ["tree", "pine", "bush"], "river": ["tree", "bush", "pine"], "reserve": ["acacia", "rock", "acacia", "bush"]}[s][i % (4 if s == "reserve" else 3)]
 		still(what, p, a, {"tree": 1.7, "appletree": 1.7, "pine": 1.8, "acacia": 2.0, "rock": 1.5}.get(what, 1.0))
-	for i in 24:
-		var a := i * TAU / 24.0
+	for i in 12:
+		var a := i * TAU / 12.0
 		var tall := i % 3 == 0
 		still("mount" if tall else "hill", Vector3(sin(a) * 40.0, -0.5, cos(a) * 40.0), a, 9.0 if tall else 8.0, land.lightened(0.2) if not tall else Color.WHITE)
 	keep()
