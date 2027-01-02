@@ -44,7 +44,7 @@
   "googlePlayUrl": null,
   "appStoreUrl": null,
   "sourceUrl": "https://github.com/tgopinath1992/animal-sanctuary",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "updatedDate": "2027-01-02",
   "playerMode": [
     "single"
@@ -69,7 +69,7 @@
     "Twelve kinds of animals, each with a short fact",
     "Freeing animals is how you grow",
     "Four wild places to protect for good",
-    "An autopilot you can switch on and off, and 1×, 2× and 4× speed",
+    "1×, 2× and 4× speed",
     "No animal is ever lost",
     "Saves on your device, with no login"
   ],
@@ -85,8 +85,9 @@
   "privacyUrl": "/privacy",
   "releaseDate": "2027-01-02",
   "releaseNotes": [
+    "You play by hand now: the Auto button is gone. Keepers you hire still help the animals. The speed button stays.",
     "The vet and the keepers are now people. The forest around is calmer, so the animals stand out.",
-    "The sanctuary is now real 3D. Turn it with your finger and watch the animals from all sides. The autopilot now also moves on and protects wild places by itself.",
+    "The sanctuary is now real 3D. Turn it with your finger and watch the animals from all sides.",
     "First playable version, small on purpose."
   ],
   "accessibility": [
