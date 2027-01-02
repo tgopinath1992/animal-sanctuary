@@ -4,7 +4,7 @@
   "name": "Animal Sanctuary",
   "tagline": "Rescue wild animals and set them free.",
   "description": "Lost and hurt wild animals come to your gate. Watch what each one does, give it what it needs, and open the gate when it is strong.",
-  "overview": "A fawn stands at the gate and pants. What does it need? Water. In this game you read animals by watching them: one shivers, one scratches, one paces up and down. Give the right thing and trust grows, until the animal is strong enough to leave. An empty pen is the best thing that can happen here. Every animal you free makes the sanctuary grow, from a backyard to a wild reserve, and every kind has a short fact to read. Later you protect whole places for good. Keepers do the daily round when you want to sit back and watch. This is an early, small version in English. It runs in the browser and has not been tested on many phones yet.",
+  "overview": "A fawn stands at the gate and pants. What does it need? Water. In this game you read animals by watching them: one shivers, one scratches, one paces up and down. Give the right thing and trust grows, until the animal is strong enough to leave. An empty pen is the best thing that can happen here. Every animal you free makes the sanctuary grow, from a backyard to a wild reserve, and every kind has a short fact to read. Later you protect whole places for good. Keepers do the daily round when you want to sit back and watch. It runs in the browser and has not been tested on many phones yet. It runs in the browser and has not been tested on many phones yet.",
   "category": "Progression Universe",
   "alsoIn": [
     "Simulation",
@@ -54,7 +54,7 @@
   "difficulty": "Easy",
   "difficultyLevels": [],
   "featured": false,
-  "status": "beta",
+  "status": "live",
   "forKids": true,
   "ageRange": "6+",
   "devices": [
