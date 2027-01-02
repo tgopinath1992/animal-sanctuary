@@ -1,0 +1,57 @@
+{
+  "id": "p09",
+  "slug": "animal-sanctuary",
+  "name": "Animal Sanctuary",
+  "tagline": "Rescue wild animals and set them free.",
+  "description": "Rescue wild animals and set them free. Success is an empty enclosure: releasing animals is what grows the sanctuary.",
+  "overview": "Animal Sanctuary is a planned game in the Progression Universe. Take in an animal, work out what it needs, build its space and help it recover. You climb step by step: backyard shelter to a network of protected wild places. What makes it different: success is an empty enclosure: releasing animals is what grows the sanctuary. The game has not been built yet, so there is nothing to play or download, and details may change.",
+  "category": "Progression Universe",
+  "alsoIn": [
+    "Simulation",
+    "Kids & Educational"
+  ],
+  "tags": [
+    "simulation",
+    "cozy",
+    "educational",
+    "progression"
+  ],
+  "coverImage": "/games/animal-sanctuary/card.jpg",
+  "screenshots": [],
+  "trailerUrl": null,
+  "gameUrl": null,
+  "googlePlayUrl": null,
+  "appStoreUrl": null,
+  "sourceUrl": "https://github.com/tgopinath1992/animal-sanctuary",
+  "version": "0.0.0",
+  "updatedDate": "2027-01-02",
+  "playerMode": [
+    "single"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 1,
+  "difficulty": "Easy",
+  "difficultyLevels": [],
+  "featured": false,
+  "status": "coming-soon",
+  "forKids": true,
+  "ageRange": "6+",
+  "devices": [
+    "Web",
+    "Mobile web",
+    "Tablet",
+    "Desktop"
+  ],
+  "features": [
+    "Work out what each animal needs",
+    "Build the right space for it to recover",
+    "Grow by releasing animals, not keeping them",
+    "A network of protected wild places"
+  ],
+  "howToPlay": [
+    "Take in an animal, work out what it needs, build its space and help it recover.",
+    "Backyard shelter to a network of protected wild places.",
+    "Success is an empty enclosure: releasing animals is what grows the sanctuary."
+  ],
+  "accent": "#7FB84A"
+}
